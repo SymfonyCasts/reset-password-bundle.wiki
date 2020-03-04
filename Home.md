@@ -1,1 +1,2 @@
 - [Configuration Reference](https://github.com/SymfonyCasts/reset-password-bundle/wiki/Confguration-Reference)
+- [Bundle Dependencies](https://github.com/SymfonyCasts/reset-password-bundle/wiki/Dependencies)
