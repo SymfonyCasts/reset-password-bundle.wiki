@@ -15,3 +15,9 @@ symfonycasts_reset_password:
 _Required_
 
 The complete namespace of the repository for the ResetPasswordRequest entity. If you used `make:reset-password`, this will be `App\Repository\ResetPasswordRequestRepository`.
+
+### `lifetime`
+
+_Optional_ - Defaults to `3600` seconds
+
+This is the length of time a reset password request is valid for in seconds after it has been created. 
