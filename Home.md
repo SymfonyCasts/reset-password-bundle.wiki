@@ -1,1 +1,1 @@
-Welcome to the reset-password-bundle wiki!
+- [Configuration Reference](https://github.com/SymfonyCasts/reset-password-bundle/wiki/Confguration-Reference)
