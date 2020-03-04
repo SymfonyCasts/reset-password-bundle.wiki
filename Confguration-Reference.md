@@ -1,1 +1,9 @@
-Welcome to the reset-password-bundle wiki!
+# Complete configuration example
+
+```
+symfonycasts_reset_password:
+  request_password_repository: App\Repository\PasswordResetRequestRepository
+  lifetime: 3600
+  throttle_limit: 3600
+  enable_garbage_collection: true
+```
